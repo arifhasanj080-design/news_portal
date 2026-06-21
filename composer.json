@@ -1,0 +1,15 @@
+{
+  "name": "protfolio/protfolio",
+  "type": "project",
+  "description": "A project in php",
+  "keywords": [],
+  "license": [  ],
+  "require": {  },
+  "require-dev": {  },
+  "autoload": {
+    "psr-4": {
+      "app\\" : "app//"
+    },
+    "files": ["app/helpers/helpers.php"]
+  }
+}
